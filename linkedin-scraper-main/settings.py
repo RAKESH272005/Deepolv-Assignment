@@ -1,0 +1,12 @@
+from dotenv import load_dotenv
+from os import getenv
+
+load_dotenv(override=True)
+
+LINKEDIN_ACCEESS_TOKEN = "AQEDAUgNmzsCYIdOAAABmMqK-rQAAAGbP7LTf1YAWC8zENp6SBkiTg0DFD5ANXAoBVufD8YPcMv8gMY6vE5_3Bp5MVxoAs85EzjBUWyw4z2_H3niahYIhN9HyfIJwH7lCtznCOdhzUMN1N6azoCR2VBc"
+LINKEDIN_ACCEESS_TOKEN_EXP = 1797231442
+HEADLESS = True
+
+# getenv('LINKEDIN_ACCEESS_TOKEN')
+# getenv('LINKEDIN_ACCEESS_TOKEN_EXP')
+# getenv('HEADLESS')
